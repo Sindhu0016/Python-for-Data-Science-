@@ -1,5 +1,7 @@
 # EPA Fuel Economy Analysis (2008–2018)
 
+Python data science project analyzing EPA fuel economy data (2008–2018) with pandas, matplotlib, and scikit-learn — EDA, trends, clustering, and predictive models.
+
 Predictive modeling project using **EPA Green Vehicle Guide – Datafile3** from [fueleconomy.gov](https://www.fueleconomy.gov/feg/download.shtml).
 
 ## Project structure
